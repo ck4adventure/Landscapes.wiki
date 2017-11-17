@@ -1,4 +1,6 @@
 800 Pics Home
 
 + [MVP List](mvp-list)
-+ [Schema](database-schema)
++ [Database Schema](database-schema)
++ [Routes](routes)
+
