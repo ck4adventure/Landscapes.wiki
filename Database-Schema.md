@@ -1,9 +1,9 @@
 ## DB Schema
 ### Users
-| Col Name      | type     | allow null? |
-| ------------- |:--------:| -----:|
-| username      | string   | false |
-| password_digest |string  | false |
-| session_token | string   | false |
-| img_url       | string   | true  |
+| Col Name      | type     | allow null? | uniq? |
+| ------------- |:--------:| :----------:|-------|
+| username      | string   | false       | true |
+| password_digest |string  | false       | true |
+| session_token | string   | false       | true |
+| img_url       | string   | true        | ? |
 
