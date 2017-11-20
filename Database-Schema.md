@@ -10,6 +10,8 @@
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
+* index on `:username, :session_token, unique: true`
+
 ### Photos
 | Col Name   | data type   | details |
 | ---------- |:-------:|:----------|
@@ -20,6 +22,8 @@
 | subtitle   | string  |     | 
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
+
+* index on `:user_id`
 
 ### Follows
 | Col Name   | data type   | details |
