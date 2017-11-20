@@ -13,3 +13,5 @@
 ![others-profile](https://raw.githubusercontent.com/ck2germany/800pics/master/design%20docs/Landscapes/Other's%20Profile.png)
 
 ![upload](https://raw.githubusercontent.com/ck2germany/800pics/master/design%20docs/Landscapes/Upload%20Photo.png)
+
+![photo-show](https://raw.githubusercontent.com/ck2germany/800pics/master/design%20docs/Landscapes/PhotoView.png)
