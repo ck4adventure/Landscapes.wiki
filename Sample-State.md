@@ -1,5 +1,5 @@
 ## Sample State
-{
+    {
   entities: {
     photos: {
       1: {
