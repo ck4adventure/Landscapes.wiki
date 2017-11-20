@@ -26,9 +26,8 @@
   * PhotoIndex
     * PhotoIndexItem
  
-## View Photo
-* PhotoViewContainer
-  * UserProfileBox
+## Show Photo
+* PhotoShowContainer
   * PhotoIndexItem
 
 ## Upload Photo
