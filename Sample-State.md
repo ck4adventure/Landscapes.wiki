@@ -31,6 +31,7 @@
             img_url: 'somepath/user1.jpg'
             users_followers: 6,
             user_follows: 10,
+            current_user_follows: true,
           },
           4: {
             id: 4,
@@ -38,6 +39,7 @@
             img_url: 'somepath/user3.jpg'
             users_followers: 22,
             user_follows: 2,
+            current_user_follows: false,
           }
         }
       }
