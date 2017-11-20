@@ -2,8 +2,11 @@
 
 [Link to Landscapes on Heroku (doesn't work yet)](#)
 + [MVP List](mvp-list)
-+ [Database Schema](database-schema)
-+ [Routes](routes)
-+ [Sample State](sample-state)
-+ [Component Hierarchy](component-hierarchy)
 + [Wireframes](wireframes)
++ [Component Hierarchy](component-hierarchy)
++ [Sample State](sample-state)
++ [Routes](routes)
++ [Database Schema](database-schema)
+
+
+
