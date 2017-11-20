@@ -2,10 +2,11 @@
 *  `/`
 *  `/login`
 *  `/signup`
-*  `/feed`
-*  `/photo`
-*  `/users/userId`
-*  `/upload`
+*  `/feed` - main home/feed
+*  `/photo` - show photo
+*  `/users/userId` - show profile
+*  `/upload` - upload photo
+
 
 ## API Routes
 ### users
