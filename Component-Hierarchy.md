@@ -28,7 +28,8 @@
  
 ## View Photo
 * PhotoViewContainer
-  * PhotoItem
+  * UserProfileBox
+  * PhotoIndexItem
 
 ## Upload Photo
 * PhotoUploadContainer
