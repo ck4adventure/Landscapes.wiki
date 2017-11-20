@@ -28,9 +28,9 @@
  
 ## View Photo
 * PhotoViewContainer
- * PhotoItem
+  * PhotoItem
 
 ## Upload Photo
 * PhotoUploadContainer
- * PhotoUploadBox
+  * PhotoUploadBox
 
