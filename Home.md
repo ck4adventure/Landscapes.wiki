@@ -1,4 +1,5 @@
-800 Pics Home
+## 800 Pics Home
+
 [Link to Landscapes on Heroku (doesn't work yet)](#)
 + [MVP List](mvp-list)
 + [Database Schema](database-schema)
