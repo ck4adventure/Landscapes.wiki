@@ -13,4 +13,4 @@
 | user_id    | int     | false     | false  |
 | img_url    | string  | false    | true   |
 | title      |string  | false      | true |
-| subtitle   | string   | false     | true |
+| subtitle   | string   | false     | false |
