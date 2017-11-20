@@ -1,7 +1,7 @@
 ## Frontend Routes
-*    /
-*    /login
-*    /signup
+*    `/`
+*    `/login`
+*    `/signup`
 *    /feed
 *    /users/userId
 *    /upload
