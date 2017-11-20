@@ -16,13 +16,15 @@
 
 ## Home/Photo Feed
 * PhotoIndexContainer
- * PhotoIndex (can reuse on profile)
-   * PhotoIndexItem
+  * PhotoIndex (can reuse on profile)
+    * PhotoIndexItem
 
 ## Profile Page
 * UserProfileContainer
- * UserProfileBox
+  * UserProfileBox
 * PhotoIndexContainer
+  * PhotoIndex
+    * PhotoIndexItem
  
 ## View Photo
 * PhotoViewContainer
