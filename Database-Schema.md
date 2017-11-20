@@ -1,7 +1,7 @@
 ## DB Schema
 ### Users
 | Col Name      | data type | details |
-| ------------- |:--------:| :----------:|
+| ------------- |:--------:| :----------|
 | id | int | not null, primary key |
 | username      | string   | not null, indexed, unique | 
 | password_digest |string  | not null |
@@ -12,7 +12,7 @@
 
 ### Photos
 | Col Name   | data type   | details |
-| ---------- |:-------:|:----------:|
+| ---------- |:-------:|:----------|
 | id | int | not null, primary key |
 | user_id    | int     | not null, indexed, foreign key | 
 | img_url    | string  | not null   | 
@@ -23,7 +23,7 @@
 
 ### Follows
 | Col Name   | data type   | details |
-| ---------- |:-------:|:----------:|
+| ---------- |:-------:|:----------|
 | id | int | not null, primary key |
 | followed_user_id | int | not null, indexed, foreign key |
 | follower_id | int | not null, indexed, foreign key |
