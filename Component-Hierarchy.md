@@ -1,9 +1,9 @@
 # Component Hierarchy
 
 ## General
-* App
-**Navbar
-**MainPage
++ App
+-Navbar
+-MainPage
 
 ## Session Form
 * SessionFormContainer
