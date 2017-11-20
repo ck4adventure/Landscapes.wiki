@@ -1,16 +1,34 @@
 ## DB Schema
 ### Users
-| Col Name      | type     | allow null? | uniq? |
-| ------------- |:--------:| :----------:|-------|
-| username      | string   | false       | true |
-| password_digest |string  | false       | true |
-| session_token | string   | false       | true |
-| img_url       | string   | true        | ? |
+| Col Name      | data type | details |
+| ------------- |:--------:| :----------:|
+| id | int | not null, primary key |
+| username      | string   | not null, indexed, unique | 
+| password_digest |string  | not null |
+| session_token | string   | not null, indexed, unique |
+| img_url       | string   | not null, defaults to placeholder|
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
 
 ### Photos
-| Col Name   | type   | allow null? | uniq? |
-| ---------- |:-------:|:----------:|------|
-| user_id    | int     | false     | false  |
-| img_url    | string  | false    | true   |
-| title      |string  | false      | true |
-| subtitle   | string   | false     | false |
+| Col Name   | data type   | details |
+| ---------- |:-------:|:----------:|
+| id | int | not null, primary key |
+| user_id    | int     | not null, indexed, foreign key | 
+| img_url    | string  | not null   | 
+| title      | string  | not null   |
+| subtitle   | string  |     | 
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
+
+### Follows
+| Col Name   | data type   | details |
+| ---------- |:-------:|:----------:|
+| id | int | not null, primary key |
+| followed_user_id | int | not null, indexed, foreign key |
+| follower_id | int | not null, indexed, foreign key |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
+
+* both foreign keys reference users
+* index on `[:followed_user_id, :follower_id], unique: true`
