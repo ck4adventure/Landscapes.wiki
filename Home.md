@@ -1,6 +1,6 @@
 ## 800 Pics Home
 
-[Link to Landscapes on Heroku (doesn't work yet)](#)
+[Link to Landscapes on Heroku](https://landscapes-reconnect.herokuapp.com/#/)
 + [MVP List](mvp-list)
 + [Wireframes](wireframes)
 + [Component Hierarchy](component-hierarchy)
